@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+    <style>
+        @import url('../common.css');
+        @import url('styles.css');
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Digital Clock</h1>
+
+        <div class="main body">
+            <div>
+                <div class="flex-div">
+                    <button class="btn btn-bg" id="clock-btn">Digital Clock</button>
+                    <button class="btn" id="stopwatch-btn">Stopwatch</button>
+                </div>
+                <div id="clock" class="time"></div>
+                <div id="stopwatch" class="hidden time">
+                    <div id="stopwatch-time"></div>
+                    <div class="btns-div">
+                        <button id="start-btn">Start</button>
+                        <button id="stop-btn">Stop</button>
+                        <button id="reset-btn">Reset</button>
+                    </div>
+                    <div id="lap-div" class="hidden">
+                        <div class="lap-btns">
+                            <button id="lap-btn">Lap</button>
+                            <button id="clear-laps-btn" class="hidden">Clear Laps</button>
+                        </div>
+                        <div id="laps-container"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+<script src="script.js">
+</script>
+
+</html>
