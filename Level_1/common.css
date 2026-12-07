@@ -11,3 +11,13 @@
     margin: 0 auto;
     padding: 20px;
 }
+.btn {
+    width: 45%;
+    height: 40px;
+    font-size: 1.5rem;
+    border: 1px solid #ccc;
+    background-color: white;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
