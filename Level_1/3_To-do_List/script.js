@@ -5,7 +5,6 @@ let taskList = document.getElementById('task-list');
 let tasks = [
     { id: 1, task: 'drink a bottle of water', priority: 'medium', isCompleted: false },
     { id: 2, task: 'study for 2 hrs', priority: 'medium', isCompleted: false },
-
 ]
 
 
@@ -14,10 +13,13 @@ const showTasks = () => {
         const li = document.createElement('li');
         li.innerHTML = `<li class="task-item">
         <span class="task-text">${value.task}</span>
+        <span>${value.priority}</span>
         <button class="delete-btn" onclick="deleteTask(id)">
         <i class="fa-solid fa-trash"></i>
         </button>
         </li>`
+
+        if(value.isCompleted) li.style.textDecoration = 'StrikeThrough'
         taskList.appendChild(li);
         taskList.style.listStyleType = 'none'
     })
